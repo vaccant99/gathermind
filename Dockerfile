@@ -11,3 +11,5 @@ COPY ${JAR_FILE} app.jar
 
 # ENTRYPOINT 정의
 ENTRYPOINT ["java", "-Dspring.profiles.active=${PROFILES}", "-Dserver.env=${ENV}", "-jar", "app.jar"]
+
+# ENTRYPOINT 정의
